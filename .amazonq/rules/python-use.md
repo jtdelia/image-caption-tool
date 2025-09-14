@@ -1,0 +1,1 @@
+- Always use uv to run python scripts, manage packages and python virtual environments
